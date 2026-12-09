@@ -147,6 +147,47 @@ export default function HomePage() {
               );
             })}
           </div>
+
+          {/* Google User Data Transparency Section (for OAuth Verification) */}
+          <div className="mt-8 rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/5">
+            <h2 className="text-base font-semibold text-neutral-900">
+              How GravityAgent Uses Your Google Data
+            </h2>
+            <p className="mt-2 text-xs leading-relaxed text-neutral-600">
+              Connecting Google is optional and strictly used to power your
+              personal productivity workspace inside GravityAgent:
+            </p>
+            <ul className="mt-3 grid grid-cols-1 gap-2 text-xs text-neutral-600 sm:grid-cols-2">
+              <li className="rounded-2xl bg-[#F7F7F5] p-3">
+                <strong className="text-neutral-900">Google Calendar:</strong>{" "}
+                Reads your events to compute free time slots, check deadline
+                slack, and create events only after you click Approve.
+              </li>
+              <li className="rounded-2xl bg-[#F7F7F5] p-3">
+                <strong className="text-neutral-900">Gmail:</strong> Reads
+                recent thread previews for summaries and prepares email drafts
+                or sends messages only after you click Approve.
+              </li>
+            </ul>
+            <p className="mt-3 text-xs text-neutral-500">
+              OAuth tokens are encrypted at rest, never sold or used for ads,
+              and can be revoked anytime. Read our full{" "}
+              <Link
+                href="/privacy"
+                className="font-medium text-[#E85D3F] underline"
+              >
+                Privacy Policy
+              </Link>{" "}
+              and{" "}
+              <Link
+                href="/terms"
+                className="font-medium text-[#E85D3F] underline"
+              >
+                Terms of Service
+              </Link>
+              .
+            </p>
+          </div>
         </div>
       </main>
 
