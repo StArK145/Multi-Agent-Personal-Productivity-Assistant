@@ -120,6 +120,16 @@ export default function RegisterPage() {
             Sign In
           </Link>
         </p>
+
+        <div className="mt-4 flex justify-center gap-4 text-xs text-neutral-400">
+          <Link href="/privacy" className="hover:text-neutral-600 hover:underline">
+            Privacy Policy
+          </Link>
+          <span>·</span>
+          <Link href="/terms" className="hover:text-neutral-600 hover:underline">
+            Terms of Service
+          </Link>
+        </div>
       </div>
     </main>
   );
