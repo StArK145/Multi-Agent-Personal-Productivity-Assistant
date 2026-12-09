@@ -130,7 +130,7 @@ export default function ChatPanel({
         <div className="w-16" />
         <div className="inline-flex items-center gap-1.5 rounded-full bg-[#E85D3F] px-4 py-1.5 text-xs font-semibold text-white shadow-md">
           <Sparkles className="h-3.5 w-3.5" />
-          AI Chatbot
+          GravityAgent
         </div>
         <div className="w-16 text-right">
           {threadId && (

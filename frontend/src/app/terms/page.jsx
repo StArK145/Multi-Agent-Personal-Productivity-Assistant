@@ -2,8 +2,8 @@ import Link from "next/link";
 import { Zap } from "lucide-react";
 
 export const metadata = {
-  title: "Terms of Service | FlowAgent",
-  description: "Terms of Service for FlowAgent Productivity Assistant.",
+  title: "Terms of Service | GravityAgent",
+  description: "Terms of Service for GravityAgent Productivity Assistant.",
 };
 
 export default function TermsOfServicePage() {
@@ -20,7 +20,7 @@ export default function TermsOfServicePage() {
                 Terms of Service
               </h1>
               <p className="text-xs text-neutral-500">
-                Effective Date: December 10, 2026 · FlowAgent Productivity Assistant
+                Effective Date: December 10, 2026 · GravityAgent Productivity Assistant
               </p>
             </div>
           </div>
@@ -38,7 +38,7 @@ export default function TermsOfServicePage() {
               1. Acceptance of Terms
             </h2>
             <p className="mt-2">
-              By accessing or using FlowAgent (&quot;the Service&quot;), you
+              By accessing or using GravityAgent (&quot;the Service&quot;), you
               agree to be bound by these Terms of Service and our{" "}
               <Link href="/privacy" className="text-[#E85D3F] underline">
                 Privacy Policy
@@ -52,7 +52,7 @@ export default function TermsOfServicePage() {
               2. Description of Service
             </h2>
             <p className="mt-2">
-              FlowAgent is an AI-assisted personal productivity workspace that
+              GravityAgent is an AI-assisted personal productivity workspace that
               helps you manage tasks, evaluate deadlines, view Google Calendar
               availability, propose calendar events, and draft Gmail messages.
             </p>
@@ -89,7 +89,7 @@ export default function TermsOfServicePage() {
             </h2>
             <p className="mt-2">
               The Service is provided on an &quot;as is&quot; and &quot;as
-              available&quot; basis without warranties of any kind. FlowAgent
+              available&quot; basis without warranties of any kind. GravityAgent
               is not liable for missed deadlines, scheduling conflicts, or
               service interruptions caused by third-party APIs (including Google
               Workspace or AI inference providers).

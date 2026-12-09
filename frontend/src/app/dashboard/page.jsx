@@ -195,7 +195,7 @@ export default function DashboardPage() {
           {/* Compact Top Bar */}
           <div className="mb-5 flex shrink-0 flex-wrap items-center justify-between gap-3 lg:hidden">
             <span className="text-sm font-bold text-neutral-900">
-              FlowAgent
+              GravityAgent
             </span>
             <div className="flex items-center gap-2">
               <GoogleConnectBtn connected={Boolean(user?.google_connected)} />

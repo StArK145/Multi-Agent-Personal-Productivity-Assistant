@@ -37,7 +37,7 @@ export default function LoginPage() {
           Welcome back
         </h1>
         <p className="mt-1 text-sm text-neutral-500">
-          Sign in to your Multi-Agent Productivity Assistant
+          Sign in to your GravityAgent workspace
         </p>
 
         {error && (

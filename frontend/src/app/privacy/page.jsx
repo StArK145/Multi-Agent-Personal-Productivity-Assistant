@@ -2,9 +2,9 @@ import Link from "next/link";
 import { Zap } from "lucide-react";
 
 export const metadata = {
-  title: "Privacy Policy | FlowAgent",
+  title: "Privacy Policy | GravityAgent",
   description:
-    "Privacy Policy and Google API Services User Data Policy disclosure for FlowAgent.",
+    "Privacy Policy and Google API Services User Data Policy disclosure for GravityAgent.",
 };
 
 export default function PrivacyPolicyPage() {
@@ -21,7 +21,7 @@ export default function PrivacyPolicyPage() {
                 Privacy Policy
               </h1>
               <p className="text-xs text-neutral-500">
-                Effective Date: December 10, 2026 · FlowAgent Productivity Assistant
+                Effective Date: December 10, 2026 · GravityAgent Productivity Assistant
               </p>
             </div>
           </div>
@@ -39,7 +39,7 @@ export default function PrivacyPolicyPage() {
               1. Information We Collect
             </h2>
             <p className="mt-2">
-              When you create an account on FlowAgent, we collect your email
+              When you create an account on GravityAgent, we collect your email
               address, timezone preference, and a securely hashed password
               (using Argon2). If you choose to connect your Google account, we
               request OAuth 2.0 access to:
@@ -74,7 +74,7 @@ export default function PrivacyPolicyPage() {
             </h2>
             <p className="mt-2">
               Your tasks, calendar availability, and email previews are used
-              exclusively to provide productivity assistance inside FlowAgent:
+              exclusively to provide productivity assistance inside GravityAgent:
               prioritizing tasks, calculating deadline slack, proposing
               calendar blocks, and drafting email replies. All external write
               actions (creating calendar events, creating Gmail drafts, or
@@ -88,7 +88,7 @@ export default function PrivacyPolicyPage() {
               3. Google API Services User Data Policy (Limited Use)
             </h2>
             <p className="mt-2">
-              FlowAgent&apos;s use and transfer to any other app of information
+              GravityAgent&apos;s use and transfer to any other app of information
               received from Google APIs will adhere to the{" "}
               <a
                 href="https://developers.google.com/terms/api-services-user-data-policy"
@@ -134,7 +134,7 @@ export default function PrivacyPolicyPage() {
               5. Data Retention &amp; Revoking Access
             </h2>
             <p className="mt-2">
-              You may revoke FlowAgent&apos;s access to your Google account at
+              You may revoke GravityAgent&apos;s access to your Google account at
               any time from your{" "}
               <a
                 href="https://myaccount.google.com/permissions"

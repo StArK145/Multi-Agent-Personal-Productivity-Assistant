@@ -37,7 +37,7 @@ export default function SidebarNav({
             </span>
             <div className="min-w-0">
               <p className="truncate text-sm font-semibold tracking-tight">
-                FlowAgent
+                GravityAgent
               </p>
               <p className="truncate text-[10px] text-neutral-400">
                 {userEmail || "Workspace"}

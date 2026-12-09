@@ -1,7 +1,7 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Multi-Agent Productivity Assistant",
+  title: "GravityAgent — Personal Productivity Assistant",
   description:
     "AI productivity assistant for calendar scheduling, email drafting, task prioritization, and deadline monitoring.",
 };
