@@ -109,12 +109,11 @@ export default function ChatPanel({
       const res = await approveChatAction(approvalId, approved, editedPayload);
       handleApiResult(res);
     } catch (err) {
-      setPendingApproval(null);
       setMessages((prev) => [
         ...prev,
         {
           role: "assistant",
-          content: `Approval error: ${err.message || "Failed to resume action."}`,
+          content: `Approval error: ${err.message || "Failed to resume action."} You can retry below.`,
           meta: null,
         },
       ]);

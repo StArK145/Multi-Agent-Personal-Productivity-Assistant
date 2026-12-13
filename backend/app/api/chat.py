@@ -159,9 +159,6 @@ async def approve_action(
             detail=f"Approval already resolved with status '{approval.status}'.",
         )
 
-    approval.status = "approved" if payload.approved else "rejected"
-    await db.commit()
-
     graph = get_graph()
     config: dict[str, Any] = {
         "configurable": {"thread_id": approval.thread_id},
@@ -172,7 +169,14 @@ async def approve_action(
         "approved": payload.approved,
         "edited_payload": payload.edited_payload or {},
     }
+    # Resume the graph before committing the approval status so transient
+    # failures (e.g. Google API or expired token) leave the approval pending
+    # and allow the user to retry.
     result_state = await graph.ainvoke(Command(resume=resume_value), config=config)
+
+    approval.status = "approved" if payload.approved else "rejected"
+    await db.commit()
+
     return await _handle_graph_outcome(
         graph, config, approval.thread_id, current_user.id, db, result_state
     )
